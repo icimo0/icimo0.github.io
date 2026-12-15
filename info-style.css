@@ -1,0 +1,217 @@
+    @font-face {
+    src: url(fonts/Bellefair-Regular.ttf);
+    font-family: Bellefair;
+}
+@font-face {
+    src: url(fonts/Cinzel-VariableFont_wght.ttf);
+    font-family: Cinzel-Variable;
+}
+@font-face {
+    src: url(fonts/CinzelDecorative-Regular.ttf);
+    font-family: Cinzel-Decorative;
+}
+@font-face {
+    src: url(fonts/CoralPixels-Regular.ttf);
+    font-family: Coral-Pixels;
+}
+@font-face {
+    src: url(fonts/Eater-Regular.ttf);
+    font-family: Eater;
+}
+@font-face {
+    src: url(fonts/FrederickatheGreat-Regular.ttf);
+    font-family: Fredericka-the-Great;
+}
+@font-face {
+    src: url(fonts/LibreBarcode39-Regular.ttf);
+    font-family: Libre-Barcode-39;
+}
+@font-face {
+    src: url(fonts/MedievalSharp-Regular.ttf);
+    font-family: Medieval-Sharp;
+}
+@font-face {
+    src: url(fonts/Oranienbaum-Regular.ttf);
+    font-family: Oranienbaum;
+}
+@font-face {
+    src: url(fonts/PirataOne-Regular.ttf);
+    font-family: Pirata-One;
+}
+@font-face {
+    src: url(fonts/Redaction10.ttf);
+    font-family: Redaction10;
+}
+@font-face {
+    src: url(fonts/Redaction20.ttf);
+    font-family:Redaction20;
+}
+@font-face {
+    src: url(fonts/Redaction35.ttf);
+    font-family: Redaction35;
+}
+@font-face {
+    src: url(fonts/Redaction50.ttf);
+    font-family: Redaction50;
+}
+@font-face {
+    src: url(fonts/Redaction70.ttf);
+    font-family: Redaction70;
+}
+@font-face {
+    src: url(fonts/Redaction100.ttf);
+    font-family: Redaction100;
+}
+@font-face {
+    src: url(fonts/SpecialElite-Regular.ttf);
+    font-family: Special-Elite;
+}
+@font-face {
+    src: url(fonts/UnifrakturMaguntia-Regular.ttf);
+    font-family: Unifraktur-Maguntia;
+}
+@font-face {
+    src: url(fonts/YujiSyuku-Regular.ttf);
+    font-family: Yuji-Syuku;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+ background-image: url(images/BackgroundImage.jpg);
+ background-repeat: no-repeat;
+ background-position: center;
+ background-attachment: fixed;
+ background-size: cover;
+}
+.article {
+ background-color: rgb(0, 34, 255);
+ /* My rule is to not let the blue show; this was just for guiding placement.*/
+ box-shadow: 0px 0px 100px 0px; color:rgba(240, 193, 7, 0.494);
+ margin-left: 200px;
+ margin-right: 200px;
+ padding-bottom: 0px;
+ text-align: center;
+}
+.title {
+ background-color: rgb(0, 0, 0);
+ color: aliceblue;
+ font-family: Pirata-One;
+ font-size: 30px;
+ margin-top:100px;
+ padding-top: 32px;
+ padding-bottom: 0px;
+ text-align: center;
+}
+.subtitle { 
+ background-color: rgb(0, 0, 0);
+ color: aliceblue;
+ font-family: Yuji-Syuku;
+ margin-top: 0px;
+ padding-top: 0px;
+ padding-bottom: 32px;
+ text-align: center;
+}
+h2 {
+    color: gold;
+    font-size: 30px;
+    margin-bottom:10px
+}
+.content {
+ color: gold;
+ background: linear-gradient(maroon, black);
+ padding-top: 32px;
+ padding-bottom: 100px;
+ margin-bottom: 0px;
+}
+.about-me {
+    align-items: center;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding-bottom: 10px;
+    height: 300px;
+    text-align: center;
+    position: center;
+}
+.about-me p {
+    color: rgb(215, 169, 169);
+    font-size: 20px;
+    font-family: Bellefair;
+    padding: 10px;
+    background-image: url(images/velvet.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment:local;
+    background-size: 110% cover;
+    border: solid black 2px;
+}
+.about-me img {
+    padding: 15px;
+    margin-left: 20px;
+    border-radius: 49%;
+    float: left;
+    height: 200px;
+}
+.friends {
+    display: inline-block;
+    animation-duration: 0.5s;
+    animation-name: big;
+    animation-delay: 0s; 
+    animation-iteration-count: infinite; 
+    animation-direction: alternate;
+    animation-play-state: paused;
+}
+.bugs {
+    display: inline-block;
+    animation-duration: 0.5s;
+    animation-name: big;
+    animation-delay: 0s; 
+    animation-iteration-count: infinite; 
+    animation-direction: alternate;
+    animation-play-state: paused;
+}
+.info {
+    display: inline-block;
+    animation-duration: 0.5s;
+    animation-name: big;
+    animation-delay: 0s; 
+    animation-iteration-count: infinite; 
+    animation-direction:alternate;
+    animation-play-state: paused;
+}
+
+.more a{
+    color: white;
+    position: center;
+    text-align: center;
+}
+.more:hover {
+    color:black;
+}
+
+.friends:hover {
+    animation-play-state: running;
+}
+.bugs:hover {
+    animation-play-state: running;
+
+}
+.info:hover {
+    animation-play-state: running;
+
+}
+
+footer {
+    color: rgba(255, 255, 255, 0.256);
+    font-size: 12px;
+}
+
+@keyframes big{
+    0%{
+    }
+    100% {
+        scale: 1.25;
+    }
+}
